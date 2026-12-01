@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+missingno
+ucimlrepo
+kagglehub
+nltk
+gensim
+opencv-python
+scikit-image
+jupyter
